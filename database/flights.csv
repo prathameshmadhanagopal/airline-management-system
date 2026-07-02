@@ -1,0 +1,6 @@
+flight_id,airline,flight_number,from_city,to_city,date,departure_time,arrival_time,duration,price,total_seats,available_seats
+A1B2C3D4,IndiGo,6E-456,Mumbai,Delhi,2026-07-15,06:00,08:10,2h 10m,3500,60,60
+E5F6G7H8,Air India,AI-101,Mumbai,Delhi,2026-07-15,09:30,11:45,2h 15m,4200,60,60
+M3N4O5P6,IndiGo,6E-789,Delhi,Mumbai,2026-07-15,07:00,09:15,2h 15m,3800,60,60
+Q7R8S9T0,Vistara,UK-801,Chennai,Bangalore,2026-07-16,08:00,09:10,1h 10m,2500,60,59
+R1S2T3U4,Air India,AI-505,Bangalore,Chennai,2026-07-16,11:00,12:05,1h 05m,2700,60,60

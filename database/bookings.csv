@@ -1,0 +1,2 @@
+booking_id,user_id,user_name,flight_id,flight_number,airline,from_city,to_city,date,departure_time,seat_number,price,booking_date,status
+BK61AF14,864f171b,prathamesh madhanagopal,Q7R8S9T0,UK-801,Vistara,Chennai,Bangalore,2026-07-16,08:00,1A,2500,2026-07-02 17:13,confirmed
